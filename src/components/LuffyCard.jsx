@@ -1,3 +1,5 @@
+import luffy from "../assets/luffy.jpeg";
+
 export default function LuffyCard() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-[url('/ocean.png')] bg-cover bg-center">
@@ -5,7 +7,7 @@ export default function LuffyCard() {
       <div className="bg-yellow-100/90 backdrop-blur-md p-6 rounded-xl shadow-2xl w-96 text-center border-4 border-black">
 
         <img
-          src="/luffy.jpeg"
+          src={luffy}
           alt="Luffy"
           className="w-48 h-48 mx-auto object-cover rounded-md border-4 border-black"
         />
